@@ -1,0 +1,27 @@
+{
+  "name": "playwright-phoenix",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ringo-1011/playwright-phoenix.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ringo-1011/playwright-phoenix/issues"
+  },
+  "homepage": "https://github.com/ringo-1011/playwright-phoenix#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.2"
+  },
+  "dependencies": {
+    "@browserbasehq/stagehand": "^3.5.0",
+    "playwright-core": "^1.60.0"
+  }
+}
